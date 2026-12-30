@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "fastmcp-calculator": {
+      "type": "http",
+      "url": "https://fastmcptool-d4gefdgndhf5bwb9.switzerlandnorth-01.azurewebsites.net/api/mcp"
+    }
+  }
+}

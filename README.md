@@ -74,7 +74,7 @@ python test_client.py https://<default-domain>/api/mcp
 
 ## Route configuration
 
-The public route is `/api/mcp`. It is set in full by `path="/api/mcp"` in `function_app.py`, and `routePrefix` is empty in `host.json` so that nothing is added in front of it. The PDF guide shows an earlier version with `path="/"` and no `routePrefix`; use the files in this repository. If you get a 404, check these two settings first.
+The public route is `/api/mcp`. It is set in full by `path="/api/mcp"` in `function_app.py`, and `routePrefix` is empty in `host.json` so that nothing is added in front of it. If you get a 404, check these two settings first.
 
 ## Security
 
