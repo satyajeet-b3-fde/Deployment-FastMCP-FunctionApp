@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.git*
+.vscode/
+local.settings.json
+test_client.py
